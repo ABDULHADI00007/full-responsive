@@ -11,6 +11,8 @@ import property_1 from "../assets/property_1.jpg";
 import property_2 from "../assets/property_2.jpg";
 import property_3 from "../assets/property_3.jpg";
 import AgentExperience from "./AgentExperience";
+import TechnologyInnovation from "./TechnologyInnovation";
+
 
 type Service = {
   id: string;
@@ -432,10 +434,10 @@ export function OurServices() {
         <UnsureServicesSuit />
         <ClientTestimonial />
         <AgentExperience />
-        <ClientExperience />
-        <AnalyticsGrowth />
-
-        <FAQSection />
+<ClientExperience />
+<AnalyticsGrowth />
+<TechnologyInnovation />
+<FAQSection />
         <Contact />
         <Footer />
       </div>
